@@ -1,0 +1,16 @@
+{
+  "name": "operation-agent",
+  "version": "1.0.0",
+  "description": "通过自定义 URL 协议调起的本地自动化操作代理",
+  "main": "src/main/main.js",
+  "scripts": {
+    "start": "electron .",
+    "install-browsers": "npx playwright install chromium"
+  },
+  "dependencies": {
+    "playwright": "^1.41.0"
+  },
+  "devDependencies": {
+    "electron": "^29.0.0"
+  }
+}

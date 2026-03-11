@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'" />
+  <title>Operation Agent</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header>
+    <div class="header-left">
+      <span id="status-dot" class="dot idle"></span>
+      <span id="status-text">等待指令</span>
+    </div>
+    <div class="header-right">
+      <button id="test-btn" class="btn btn-test" title="触发一次测试填写">测试</button>
+      <button id="clear-btn" class="btn btn-clear">清空</button>
+      <button id="close-btn" class="btn btn-close">关闭</button>
+    </div>
+  </header>
+
+  <div class="usage-hint">
+    <strong>调用方式：</strong>在浏览器地址栏输入
+    <code>operation-agent://ping</code>
+    或参考底部说明
+  </div>
+
+  <div id="log-panel"></div>
+
+  <footer>
+    <span id="app-version">v1.0.0</span>
+    <span class="footer-tip">
+      协议格式：<code>operation-agent://fill?url=...&amp;username=admin&amp;password=123456&amp;fullName=...</code>
+    </span>
+  </footer>
+
+  <script src="renderer.js"></script>
+</body>
+</html>
